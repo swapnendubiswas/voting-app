@@ -1,0 +1,18 @@
+{
+    "name": "Narendra Modi",
+    "party": "BJP",
+    "age": 73,
+    "votes": [
+        {
+            "user": "609c1f2e8f1b2c0015b8e4d0",
+            "voteedAt": "2024-06-15T10:20:30Z"
+        },
+        {
+            "user": "609c1f3a8f1b2c0015b8e4d1",
+            "voteedAt": "2024-06-16T11:25:35Z"
+        }
+
+    ],
+    "voteCount": 2
+
+}
